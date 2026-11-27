@@ -532,7 +532,7 @@ Run notebooks from their respective directories to preserve relative imports and
 
 The final Gradio application provides an interactive interface for monitoring discovered deals, estimated product values, potential savings, and multi-agent execution.
 
-![The Price Is Right - Final Application](Final_Output.jpg)
+![The Price Is Right - Final Application](Final_Output.jpeg)
 
 ## Conclusion
 
