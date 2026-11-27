@@ -1,0 +1,71 @@
+# Environment Variables and Credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+credentials.json
+*.pem
+*.key
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Vector Database
+products_vectorstore/
+chroma.sqlite3
+*.sqlite3
+*.db
+*.db-journal
+
+# Trained Model Weights
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# Model Training Checkpoints
+checkpoint-*/
+checkpoints/
+outputs/
+
+# Generated Dataset Files
+*.pkl
+*.pickle
+*.parquet
+*.jsonl
+human_out.csv
+
+# Agent Memory
+memory.json
+
+# Experiment Tracking
+wandb/
+runs/
+
+# Logs
+*.log
+logs/
+
+# Hugging Face and Local Cache
+.cache/
+huggingface_cache/
+
+# IDE Configuration
+.vscode/
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
