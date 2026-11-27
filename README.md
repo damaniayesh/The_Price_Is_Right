@@ -528,6 +528,12 @@ Run notebooks from their respective directories to preserve relative imports and
 - The first notebook in the model fine-tuning directory contains a Colab reference.
 - Estimated product values and potential savings are model predictions and do not guarantee actual market value.
 
+### Intelligent Deal Discovery Dashboard
+
+The final Gradio application provides an interactive interface for monitoring discovered deals, estimated product values, potential savings, and multi-agent execution.
+
+![The Price Is Right - Final Application](Final_Output.jpg)
+
 ## Conclusion
 
 The Price Is Right demonstrates how traditional machine learning, deep learning, large language models, retrieval-augmented generation, and multi-agent systems can be combined to solve a practical product pricing problem.
